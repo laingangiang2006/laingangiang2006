@@ -10,11 +10,10 @@
 ### 🚀 About Me
  
 - Commerce undergraduate (Business Information Systems) at **Macquarie University**, NSW, Australia
-- Currently a **Development Executive at YBOX**, turning mentor feedback into Power BI dashboards
 - Currently working on: **time-series forecasting with LSTM & SARIMA models**
 - Learning: **deep learning for finance, advanced EDA storytelling**
-- I turn coffee into `.ipynb` files
-- 🎯 2026 goal: **land a data analytics internship and keep stacking real-world projects**
+- I turn matcha into `.ipynb` files
+- 2026 goal: **land a data analytics internship and keep stacking real-world projects**
 - Fun fact: **I've cleaned more messy datasets than I'd like to admit**
 - Reach me: **[LinkedIn](https://www.linkedin.com/in/laingangiang2006/) · [Kaggle](https://www.kaggle.com/laingangiang2006)**
 
